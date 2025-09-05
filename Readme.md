@@ -947,3 +947,13 @@ https://codepen.io/pen/
     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE');
     res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
     next();
+
+
+# ----- 24- Rest-Advanced ---------------------
+
+# Validations---
+npm install --save express-validator
+npm install --save mongoose
+npm install --save multer
+npm install --save bcryptjs -- to encrypt passwords
+npm install --save jsonwebtoken
