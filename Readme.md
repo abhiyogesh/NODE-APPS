@@ -957,3 +957,7 @@ npm install --save mongoose
 npm install --save multer
 npm install --save bcryptjs -- to encrypt passwords
 npm install --save jsonwebtoken
+
+
+# ------------------25- Async/Await ---------
+# Q - What is top level await in node.js 
