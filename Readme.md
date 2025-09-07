@@ -961,3 +961,8 @@ npm install --save jsonwebtoken
 
 # ------------------25- Async/Await ---------
 # Q - What is top level await in node.js 
+
+# ---- 26 - Websockets &Socket.io
+npm install --save socket.io
+
+npm install --save socket.io-client - for frontend project for the connetion from backend

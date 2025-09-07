@@ -58,7 +58,11 @@ app.use((error,req,res,next) =>{
 
 mongoose.connect('mongodb+srv://yogeshsharrma356:test1234@cluster0.ijyczvo.mongodb.net/messages')
 .then(result =>{
-  app.listen(8080);
+const server =  app.listen(8080);
+  const io = require('./socket').init(server);
+  io.on('connection', socket =>{
+    console.log('Client connected')
+  })
   console.log('Server is running on port 8080');
 })
 .catch(err => console.log(err));
